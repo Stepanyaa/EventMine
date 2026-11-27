@@ -1,0 +1,324 @@
+updates:
+  enabled: true
+  notify-admins: true
+
+settings:
+  language: auto
+  default-language: en_US
+  prefix-enabled: false
+  prefix: '&8[&6EventMine&8] &r'
+  colors:
+    primary: '#ff6a00'
+    secondary: '#ffff00'
+    accent: '#00ffff'
+    success: '#55ff55'
+    error: '#ff5555'
+    warning: '#ffaa00'
+    info: '#aaaaaa'
+
+display:
+  obsidian-mine:
+    time: '&eTime: &b%time%'
+    remaining-blocks: '&eBlocks left: &b%amount%'
+  treasure:
+    time: '&eTime: &b%time%'
+    durability: '&eDurability: &c%amount%'
+
+custom-messages: {}
+
+events:
+  obsidian_mine:
+    name: 'Obsidian Mine'
+    world: world
+    respawn-time: 5400
+    mine-duration: 900
+    broadcast-before: 60
+    sounds:
+      spawn: BLOCK_END_PORTAL_SPAWN
+      block-break: ENTITY_EXPERIENCE_ORB_PICKUP
+      volume: 0.8
+      pitch: 1.0
+    protection:
+      radius: 15
+      blocked-blocks:
+        - DIAMOND_BLOCK
+        - DIAMOND_ORE
+        - EMERALD_ORE
+        - OBSIDIAN
+        - BEDROCK
+        - ANCIENT_DEBRIS
+    random-spawn:
+      enabled: true
+      center-x: 0
+      center-z: 0
+      radius: 2000
+      max-attempts: 12
+      min-y: 60
+      max-y: 90
+    fixed-location:
+      x: 100
+      y: 70
+      z: 100
+    size:
+      width: 5
+      height: 5
+      depth: 5
+    materials:
+      OBSIDIAN: 70.0
+      CRYING_OBSIDIAN: 15.0
+      GILDED_BLACKSTONE: 15.0
+    types:
+      default:
+        name: 'Obsidian Mine'
+        drops:
+          money:
+            chance: 100.0
+            amount: 10
+          common-resources:
+            chance: 40.0
+            min-amount: 1
+            max-amount: 3
+            items:
+              - IRON_NUGGET
+              - GOLD_NUGGET
+              - COOKED_BEEF
+              - BREAD
+              - APPLE
+          rare-resources:
+            chance: 10.0
+            min-amount: 1
+            max-amount: 1
+            items:
+              - GOLD_INGOT
+              - IRON_INGOT
+              - DIAMOND
+              - EMERALD
+          legendary:
+            chance: 0.1
+            min-amount: 1
+            max-amount: 1
+            items:
+              - NETHERITE_INGOT
+          points:
+            chance: 1.0
+            min: 1
+            max: 2
+          effects:
+            chance: 15.0
+            list:
+              - 'SPEED:200:2'
+              - 'FAST_DIGGING:400:2'
+              - 'JUMP:200:2'
+              - 'NIGHT_VISION:600:1'
+              - 'WATER_BREATHING:600:1'
+              - 'SLOW:100:1'
+              - 'SLOW_DIGGING:100:1'
+          event-items: {}
+
+  treasure_hunt:
+    name: 'Treasure Vault'
+    world: world
+    respawn-time: 3600
+    duration: 1800
+    broadcast-before: 60
+    sounds:
+      spawn: ENTITY_WITHER_SPAWN
+      hit: BLOCK_RESPAWN_ANCHOR_CHARGE
+      drop: ENTITY_ITEM_PICKUP
+      volume: 1.0
+      pitch: 1.0
+    random-spawn:
+      enabled: true
+      center-x: 0
+      center-z: 0
+      radius: 3000
+      max-attempts: 12
+      min-y: 60
+      max-y: 120
+    fixed-location:
+      x: 200
+      y: 80
+      z: 200
+    structure:
+      radius: 4
+      clear-height: 5
+      base-materials:
+        - STONE_BRICKS
+        - MOSSY_STONE_BRICKS
+        - CRACKED_STONE_BRICKS
+        - MOSSY_COBBLESTONE
+      corner-pillars: true
+      decorations:
+        enabled: true
+        material: JUNGLE_LEAVES
+        amount: 10
+    shulker:
+      material: RESPAWN_ANCHOR
+      required-tool: PICKAXE
+      hits: 100
+      offset:
+        x: 0
+        y: 3
+        z: 0
+    protection:
+      radius: 20
+      no-build-radius: 20
+      no-break-radius: 20
+    animation:
+      interval-ticks: 8
+      vertical-velocity: 0.6
+      horizontal-velocity: 0.15
+    drops:
+      item1:
+        material: NETHERITE_INGOT
+        min: 1
+        max: 3
+        chance: 1
+      item2:
+        material: TOTEM_OF_UNDYING
+        min: 1
+        max: 1
+        chance: 30
+      item3:
+        material: NETHERITE_SCRAP
+        min: 2
+        max: 4
+        chance: 40
+      item4:
+        material: GOLD_INGOT
+        min: 3
+        max: 8
+        chance: 25
+      item5:
+        material: IRON_INGOT
+        min: 5
+        max: 12
+        chance: 35
+      item6:
+        material: DIAMOND
+        min: 2
+        max: 6
+        chance: 15
+      item7:
+        material: EMERALD
+        min: 3
+        max: 9
+        chance: 20
+      item8:
+        material: IRON_NUGGET
+        min: 5
+        max: 20
+        chance: 60
+      item9:
+        material: GOLD_NUGGET
+        min: 3
+        max: 15
+        chance: 50
+      item10:
+        material: COOKED_BEEF
+        min: 2
+        max: 8
+        chance: 45
+      item11:
+        material: BREAD
+        min: 3
+        max: 10
+        chance: 55
+      item12:
+        material: APPLE
+        min: 1
+        max: 5
+        chance: 40
+      item13:
+        material: ENCHANTED_BOOK
+        min: 1
+        max: 1
+        chance: 25
+      item14:
+        material: SHULKER_SHELL
+        min: 1
+        max: 2
+        chance: 15
+      item15:
+        material: HEART_OF_THE_SEA
+        min: 1
+        max: 1
+        chance: 5
+      item16:
+        material: NETHER_STAR
+        min: 1
+        max: 1
+        chance: 1
+      item17:
+        material: MUSIC_DISC_PIGSTEP
+        min: 1
+        max: 1
+        chance: 8
+      item18:
+        material: GOLDEN_CARROT
+        min: 2
+        max: 8
+        chance: 30
+      item19:
+        material: END_CRYSTAL
+        min: 1
+        max: 2
+        chance: 12
+      item20:
+        material: DRAGON_BREATH
+        min: 1
+        max: 3
+        chance: 18
+      item21:
+        material: CHORUS_FRUIT
+        min: 4
+        max: 16
+        chance: 65
+
+  airdrop:
+    name: 'Air Drop'
+    world: world
+    enabled: true
+    respawn-time: 7200
+    broadcast-before: 60
+    event-time: 300
+    capture-duration: 60
+    capture-radius: 5.0
+    protection:
+      radius: 8.0
+      prevent-hopper-transfer: true
+      prevent-hopper-pickup: true
+    random-spawn:
+      enabled: true
+      center-x: 0
+      center-z: 0
+      radius: 2000
+      max-attempts: 12
+    fixed-location:
+      x: 0
+      z: 0
+    chest:
+      open-duration: 180
+      only-winner-can-open: false
+    flight:
+      start-height: 110
+      duration-seconds: 18
+      particle-interval: 5
+      sound-interval-seconds: 0
+      parachute-particle-radius: 1.45
+      parachute-height: 2.0
+    sounds:
+      flight-sound: ENTITY_PHANTOM_FLAP
+      flight-tick-sound: BLOCK_NOTE_BLOCK_CHIME
+      land-sound: ENTITY_GENERIC_EXPLODE
+      capture-start-sound: BLOCK_BEACON_ACTIVATE
+      capture-contested-sound: BLOCK_BEACON_DEACTIVATE
+      capture-complete-sound: UI_TOAST_CHALLENGE_COMPLETE
+      capture-fail-sound: BLOCK_ANVIL_LAND
+      volume: 0.9
+      pitch: 1.0
+    hologram:
+      waiting: '&6&lAIR DROP &7| &f%time%'
+      capturing: '&a&lCAPTURING &7| &f%time%'
+      contested: '&c&lCONTESTED!'
+      claimed: '&6&lCLAIMED &7| &fOpen the chest'
