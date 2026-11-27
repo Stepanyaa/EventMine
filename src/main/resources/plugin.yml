@@ -1,0 +1,19 @@
+name: EventMine
+main: ru.stepanyaa.eventmine.EventMinePlugin
+version: 2.0.0
+api-version: '1.16'
+folia-supported: true
+author: Stepanyaa
+description: Expandable Minecraft event system with mining, treasure and air drop events
+softdepend: [Vault, PlayerPoints, PlaceholderAPI]
+
+commands:
+  eventmine:
+    description: EventMine status and administration
+    usage: /eventmine [reload|obsidian|treasure|airdrop|rewards|chances]
+    aliases: [em]
+
+permissions:
+  eventmine.admin:
+    description: Allows management of EventMine events and rewards
+    default: op
