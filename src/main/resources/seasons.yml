@@ -1,0 +1,86 @@
+settings:
+  mode: AUTO
+  manual-season: WINTER
+  timezone: Europe/Warsaw
+  config-version: 2
+  scheduler:
+    enabled: true
+    startup-delay-seconds: 900
+    minimum-delay-seconds: 3600
+    maximum-delay-seconds: 7200
+    broadcast-before-seconds: 60
+    minimum-online-players: 1
+
+seasons:
+  winter:
+    display-name: '&bЗима'
+    start: '12-01'
+    end: '03-01'
+    weights:
+      obsidian: 30
+      treasure: 35
+      airdrop: 25
+      frozen_mine: 100
+      ice_vault: 75
+    visuals:
+      ambient-particle: SNOWFLAKE
+      airdrop-particle: CLOUD
+      airdrop-snow-particle: SNOWFLAKE
+      parachute-particle: SNOWFLAKE
+      airdrop-wind-sound: BLOCK_SNOW_STEP
+      bossbar-color: BLUE
+      bossbar-style: SOLID
+  spring:
+    display-name: '&aВесна'
+    start: '03-01'
+    end: '06-01'
+    weights:
+      obsidian: 50
+      treasure: 45
+      airdrop: 35
+      frozen_mine: 3
+      ice_vault: 2
+    visuals:
+      ambient-particle: VILLAGER_HAPPY
+      airdrop-particle: CLOUD
+      airdrop-snow-particle: VILLAGER_HAPPY
+      parachute-particle: VILLAGER_HAPPY
+      airdrop-wind-sound: BLOCK_GRASS_STEP
+      bossbar-color: GREEN
+      bossbar-style: SOLID
+  summer:
+    display-name: '&eЛето'
+    start: '06-01'
+    end: '09-01'
+    weights:
+      obsidian: 55
+      treasure: 45
+      airdrop: 40
+      frozen_mine: 0
+      ice_vault: 0
+    visuals:
+      ambient-particle: VILLAGER_HAPPY
+      airdrop-particle: CLOUD
+      airdrop-snow-particle: VILLAGER_HAPPY
+      parachute-particle: FIREWORKS_SPARK
+      airdrop-wind-sound: BLOCK_GRASS_STEP
+      bossbar-color: YELLOW
+      bossbar-style: SOLID
+  autumn:
+    display-name: '&6Осень'
+    start: '09-01'
+    end: '12-01'
+    weights:
+      obsidian: 50
+      treasure: 50
+      airdrop: 35
+      frozen_mine: 2
+      ice_vault: 1
+    visuals:
+      ambient-particle: FALLING_DUST
+      airdrop-particle: CLOUD
+      airdrop-snow-particle: FALLING_DUST
+      parachute-particle: FALLING_DUST
+      airdrop-wind-sound: BLOCK_GRASS_STEP
+      bossbar-color: RED
+      bossbar-style: SOLID

@@ -1,0 +1,19 @@
+name: EventMine
+main: ru.stepanyaa.eventmine.EventMinePlugin
+version: 3.0.0
+api-version: '1.16'
+folia-supported: true
+author: Stepanyaa
+description: Seasonal Minecraft event system with mining, treasure, air drop and winter events
+softdepend: [Vault, PlayerPoints, PlaceholderAPI, WorldGuard]
+
+commands:
+  eventmine:
+    description: EventMine status and administration
+    usage: /em [season|chances|rewards|reload|spawn] or /eventmine spawn <event> <create|tp|remove>
+    aliases: [em]
+
+permissions:
+  eventmine.admin:
+    description: Allows management of EventMine events and rewards
+    default: op
